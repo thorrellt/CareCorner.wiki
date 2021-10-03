@@ -1,4 +1,3 @@
-## [User Manual](user-manual)
 - [Installing Care Corner](installation)
 - [Welcome Screen](welcome-screen)
 - [Login Screen](login-screen)
