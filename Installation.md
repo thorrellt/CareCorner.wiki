@@ -8,9 +8,10 @@
     - if it is not then click 
 
             `File > New > Import from Version Control > Git`
-    - Then paste https://git-community.cs.odu.edu/ewebb/Care_Corner.git in the URL box and click `Clone`
+    - Then paste https://github.com/thorrellt/CareCorner.git in the URL box and click `Clone`
 
-3. Check that there was a successful build 
-4. Run the app on the built in emulator (Pixel 3A is recommended). 
+3. Build the application using the build.gradle file located in CareCorner/care-corner-mobile/
 
-To include database connection follow the instructions on the API readMe [here](https://git-community.cs.odu.edu/ewebb/Care_Corner/-/blob/master/care-corner-api/README.md)
+4. Run the app on an emulator. 
+
+To include database connection follow the instructions on the API readMe [here](CareCorner/care-corner-api/README.md )
