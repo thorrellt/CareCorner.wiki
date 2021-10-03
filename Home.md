@@ -1,7 +1,6 @@
 Welcome to the CareCorner wiki!  
 
 
-## User Manual
 - [Installing Care Corner](installation)
 - [Welcome Screen](welcome-screen)
 - [Login Screen](login-screen)
