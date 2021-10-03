@@ -1,14 +1,6 @@
-1. Install [Android Studio](https://developer.android.com/studio/install)
+1. Download the zip file from [Master](https://github.com/thorrellt/CareCorner.git) and unzip in on your PC.
 
-2. Next, clone the repository, 
-    - if this is your first time using Android Studio click 
-
-            `Check out project from Version Control > Git`
-
-    - if it is not then click 
-
-            `File > New > Import from Version Control > Git`
-    - Then paste https://github.com/thorrellt/CareCorner.git in the URL box and click `Clone`
+2. Import the Project in Android Studio
 
 3. Build the application using the build.gradle file located in CareCorner/care-corner-mobile/
 
