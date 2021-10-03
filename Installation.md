@@ -14,4 +14,4 @@
 
 4. Run the app on an emulator. 
 
-To include database connection follow the instructions on the API readMe [here](CareCorner/care-corner-api/README.md )
+To include database connection follow the instructions on the API readMe [here](https://github.com/thorrellt/CareCorner/blob/master/care-corner-api/README.md)
